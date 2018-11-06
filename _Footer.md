@@ -1,3 +1,3 @@
 
-唯有爱与科技不可辜负。
+Only love ❤ and technology 🛰 can not be lived up to.
 
